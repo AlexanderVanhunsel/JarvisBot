@@ -1,0 +1,6 @@
+#Backend dependencies
+fastapi
+uvicorn[standard]
+
+openai
+python-dotenv #reading .env files
