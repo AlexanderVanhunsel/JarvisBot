@@ -23,7 +23,7 @@ class Message(BaseModel):
 class ChatRequest(BaseModel):
     messages: list[Message] = Field(min_length=1,max_length=MAXMESSAGE)
 
-    """@field_validator: zodat je een eigen regel mag schrijven"""
+    #@field_validator: zodat je een eigen regel mag schrijven
     @field_validator("messages")
     @classmethod
     def lastMessageUser(cls, messages: list[Message]) -> list[Message]:
